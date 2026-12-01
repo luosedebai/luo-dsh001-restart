@@ -1,0 +1,4 @@
+- insert:
+    - id: luo-dsh001-restart
+      name: luo-dsh001-restart
+      config: {}

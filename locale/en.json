@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local Tray Restart",
+    "description": "Local build of the DSH tray icon and restart button: restart the app and its host from the tray menu or the session header. Disconnected from upstream and never auto-updated."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "name": "luo-dsh001-restart",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "本地托盘重启（版权：luosedebai）：Windows 通知区图标 + 会话标题栏重启按钮，重启 DeepSeek Assistant（应用 + Host）。",
+  "license": "UNLICENSED",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "restart",
+    "tray",
+    "windows",
+    "local"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "assets/icon-96.png",
+    "assets/icon-180.png",
+    "assets/tray.ps1",
+    "assets/restart.ps1",
+    "assets/launch-tray.ps1",
+    "assets/launch-restart.ps1",
+    "assets/hidden-process.ps1"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "author": "luosedebai"
+}
