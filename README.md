@@ -1,6 +1,6 @@
 # luo-dsh001-restart
 
-> 作者：luosedebai（51%）· DeepSeek（49%）· 本地定制插件。
+> 版权：luosedebai · 本地定制插件。
 
 Windows 通知区图标 + 会话标题栏按钮，用来一键重启 DeepSeek Harness（应用 + Host）。改完插件、改完配置、界面卡住的时候，不必手动找进程关掉再打开。
 
@@ -37,6 +37,10 @@ Windows 通知区图标 + 会话标题栏按钮，用来一键重启 DeepSeek Ha
 - 仅 Windows：托盘与重启都依赖 PowerShell 和任务栏 API。
 - 重启会结束当前会话进程，未保存的输入会丢。
 - 插件目录改名时，`package.json` 的 `name`、依赖行、`client.js` 的 loader id 要一起改。
+
+## 说明
+
+本项目部分代码由 AI 生成，经作者审阅、修改和维护。
 
 ## 关于 Star
 
