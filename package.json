@@ -4,7 +4,7 @@
   "type": "module",
   "private": true,
   "description": "本地托盘重启（版权：luosedebai）：Windows 通知区图标 + 会话标题栏重启按钮，重启 DeepSeek Assistant（应用 + Host）。",
-  "license": "UNLICENSED",
+  "license": "MIT",
   "keywords": [
     "dsh",
     "dsh-plugin",
